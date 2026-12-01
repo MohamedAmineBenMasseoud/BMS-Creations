@@ -13,6 +13,7 @@ my-portfolio/
 ├── projects.html           — All projects portfolio with interactive category filtering
 ├── contact.html            — Contact info & Web3Forms submission with mailto fallback
 ├── projects/
+│   ├── ecocampus/          — EcoCampus – FolkValley showcase detail page
 │   ├── lqitha/             — Lqitha (لقيتها) showcase detail page
 │   ├── capaventure-tunisie/ — CapAventure Tunisie showcase detail page
 │   ├── stageconnect/       — StageConnect ISET showcase detail page
@@ -38,48 +39,52 @@ my-portfolio/
 
 ---
 
-## 🚀 7 Flagship Projects
+## 🚀 8 Flagship Projects
 
 All project metadata is centralized in [`data/projects.js`](data/projects.js), which dynamically populates both the Home orbit deck and the Projects filter grid:
 
-1. **Lqitha (لقيتها)** (`projects/lqitha/`)
+1. **EcoCampus – FolkValley** (`projects/ecocampus/`)
+   - *Category:* C99 Data Engine & Web Analytics
+   - *Stack:* C99, JSON, HTML5, CSS3, ES Modules, Chart.js
+   - *Description:* Campus energy and resource monitoring system combining a C99 CSV-to-JSON data processor (`module_c`) with a 7-page framework-free ES-module web dashboard (`web`) featuring heatmaps, linear projections, CSV exports, PDF reports, and Light/Dark/Live themes.
+
+2. **Lqitha (لقيتها)** (`projects/lqitha/`)
    - *Category:* Full-Stack PHP & MySQL Web App
    - *Stack:* PHP 8, MySQL, PDO, JavaScript, Leaflet, Chart.js, Bootstrap 5
    - *Description:* Bizerte community lost & found network featuring SQL Haversine smart matching, secret-question ownership claims, live AJAX private chat, interactive Leaflet maps, printable QR posters, and a Chart.js admin dashboard.
 
-2. **CapAventure Tunisie** (`projects/capaventure-tunisie/`)
+3. **CapAventure Tunisie** (`projects/capaventure-tunisie/`)
    - *Category:* Vue 3 E-Commerce SPA
    - *Stack:* Vue 3, Vue Router, Vite, CSS3, LocalStorage
    - *Description:* Outdoor equipment and expedition pack rental platform across Tunisia featuring pack & stock filtering, variant selection, dynamic TND quote building, and customer reviews.
 
-3. **StageConnect ISET** (`projects/stageconnect/`)
+4. **StageConnect ISET** (`projects/stageconnect/`)
    - *Category:* Web Platform Prototype
    - *Stack:* HTML5, CSS3, JavaScript, LocalStorage, Chart.js, Google Apps Script
    - *Description:* Interactive internship management platform prototype for ISET Djerba students and companies with multi-criteria filtering, simulated dashboards, and Google Sheets integration.
 
-4. **Enactus ISET Djerba** (`projects/enactus-iset/`)
+5. **Enactus ISET Djerba** (`projects/enactus-iset/`)
    - *Category:* Community Impact Platform
    - *Stack:* HTML5, CSS3, JavaScript, Social Impact, UI/UX
    - *Description:* Official showcase platform for student-led social entrepreneurship initiatives, before/after project sliders, and animated team cards.
 
-5. **Hand Tracking + 3D Particle System (Pro)** (`projects/particle-heart/`)
+6. **Hand Tracking + 3D Particle System (Pro)** (`projects/particle-heart/`)
    - *Category:* Interactive WebGL & Computer Vision
    - *Stack:* Three.js, MediaPipe Hands, WebGL, WebRTC
    - *Description:* Real-time 3D particle simulation (~18,000 points) responding to webcam hand gestures with dynamic shape morphing (heart, star, sphere).
 
-6. **Gesture Puzzle: Studio Edition Premium** (`projects/gesture-puzzle/`)
+7. **Gesture Puzzle: Studio Edition Premium** (`projects/gesture-puzzle/`)
    - *Category:* Motion-Controlled Interactive Game
    - *Stack:* JavaScript, HTML5 Canvas, MediaPipe Hands, Web Audio API
    - *Description:* Browser motion puzzle game that slices webcam snapshots into a 3×3 jigsaw with custom bezier tabs, solved via pinch-and-drag gestures.
 
-7. **SYZ — My Plot Twist** (`projects/my-plot-twist/`)
+8. **SYZ — My Plot Twist** (`projects/my-plot-twist/`)
    - *Category:* Interactive Narrative Platform
    - *Stack:* JavaScript, HTML5, CSS3, Web Audio, UI/UX
    - *Description:* Atmospheric choose-your-own-adventure storytelling experience with dynamic decision trees and client-side state persistence.
 
 ### Additional Projects
 - **Djerba Budget**: Personal web app for budget management (expenses, history, savings goals), responsive, local data saving (*HTML, CSS, JavaScript, LocalStorage*).
-- **EcoCampus – FolkValley**: Academic project: C program to process consumption data paired with an interactive web dashboard with filters and statistical charts (*C, HTML, CSS, JavaScript, JSON, Chart.js*).
 
 ---
 
