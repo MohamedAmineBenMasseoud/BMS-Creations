@@ -13,6 +13,7 @@ my-portfolio/
 ├── projects.html           — All projects portfolio with interactive category filtering
 ├── contact.html            — Contact info & Web3Forms submission with mailto fallback
 ├── projects/
+│   ├── lqitha/             — Lqitha (لقيتها) showcase detail page
 │   ├── capaventure-tunisie/ — CapAventure Tunisie showcase detail page
 │   ├── stageconnect/       — StageConnect ISET showcase detail page
 │   ├── enactus-iset/       — Enactus ISET Djerba showcase detail page
@@ -37,36 +38,41 @@ my-portfolio/
 
 ---
 
-## 🚀 6 Flagship Projects
+## 🚀 7 Flagship Projects
 
 All project metadata is centralized in [`data/projects.js`](data/projects.js), which dynamically populates both the Home orbit deck and the Projects filter grid:
 
-1. **CapAventure Tunisie** (`projects/capaventure-tunisie/`)
+1. **Lqitha (لقيتها)** (`projects/lqitha/`)
+   - *Category:* Full-Stack PHP & MySQL Web App
+   - *Stack:* PHP 8, MySQL, PDO, JavaScript, Leaflet, Chart.js, Bootstrap 5
+   - *Description:* Bizerte community lost & found network featuring SQL Haversine smart matching, secret-question ownership claims, live AJAX private chat, interactive Leaflet maps, printable QR posters, and a Chart.js admin dashboard.
+
+2. **CapAventure Tunisie** (`projects/capaventure-tunisie/`)
    - *Category:* Vue 3 E-Commerce SPA
    - *Stack:* Vue 3, Vue Router, Vite, CSS3, LocalStorage
    - *Description:* Outdoor equipment and expedition pack rental platform across Tunisia featuring pack & stock filtering, variant selection, dynamic TND quote building, and customer reviews.
 
-2. **StageConnect ISET** (`projects/stageconnect/`)
+3. **StageConnect ISET** (`projects/stageconnect/`)
    - *Category:* Web Platform Prototype
    - *Stack:* HTML5, CSS3, JavaScript, LocalStorage, Chart.js, Google Apps Script
    - *Description:* Interactive internship management platform prototype for ISET Djerba students and companies with multi-criteria filtering, simulated dashboards, and Google Sheets integration.
 
-3. **Enactus ISET Djerba** (`projects/enactus-iset/`)
+4. **Enactus ISET Djerba** (`projects/enactus-iset/`)
    - *Category:* Community Impact Platform
    - *Stack:* HTML5, CSS3, JavaScript, Social Impact, UI/UX
    - *Description:* Official showcase platform for student-led social entrepreneurship initiatives, before/after project sliders, and animated team cards.
 
-4. **Hand Tracking + 3D Particle System (Pro)** (`projects/particle-heart/`)
+5. **Hand Tracking + 3D Particle System (Pro)** (`projects/particle-heart/`)
    - *Category:* Interactive WebGL & Computer Vision
    - *Stack:* Three.js, MediaPipe Hands, WebGL, WebRTC
    - *Description:* Real-time 3D particle simulation (~18,000 points) responding to webcam hand gestures with dynamic shape morphing (heart, star, sphere).
 
-5. **Gesture Puzzle: Studio Edition Premium** (`projects/gesture-puzzle/`)
+6. **Gesture Puzzle: Studio Edition Premium** (`projects/gesture-puzzle/`)
    - *Category:* Motion-Controlled Interactive Game
    - *Stack:* JavaScript, HTML5 Canvas, MediaPipe Hands, Web Audio API
    - *Description:* Browser motion puzzle game that slices webcam snapshots into a 3×3 jigsaw with custom bezier tabs, solved via pinch-and-drag gestures.
 
-6. **SYZ — My Plot Twist** (`projects/my-plot-twist/`)
+7. **SYZ — My Plot Twist** (`projects/my-plot-twist/`)
    - *Category:* Interactive Narrative Platform
    - *Stack:* JavaScript, HTML5, CSS3, Web Audio, UI/UX
    - *Description:* Atmospheric choose-your-own-adventure storytelling experience with dynamic decision trees and client-side state persistence.

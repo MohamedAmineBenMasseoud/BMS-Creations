@@ -249,7 +249,7 @@ function renderGallery(project) {
       const title = escapeGalleryHtml(item.title || "");
       const caption = escapeGalleryHtml(item.caption || item.title || "");
       const alt = escapeGalleryHtml(item.alt || item.title || project.title);
-      const mobileClass = item.mobile ? " project-gallery__item--mobile" : "";
+      const mobileClass = item.mobile || item.contain ? " project-gallery__item--mobile" : "";
 
       return `
         <button type="button" class="project-gallery__item${mobileClass}" data-gallery-index="${idx}" aria-label="${caption}">
