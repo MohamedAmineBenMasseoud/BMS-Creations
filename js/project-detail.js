@@ -214,11 +214,150 @@ function loadProjectDetail() {
     }
   }
 
+  // Screenshot Gallery
+  renderGallery(project);
+
   // Related projects
   renderRelated(rawProject);
 
   // Page title
   document.title = `${project.title} — Portfolio`;
+}
+
+/* ── Screenshot Gallery & Lightbox ── */
+let galleryLightboxItems = [];
+let galleryLightboxIndex = 0;
+
+function renderGallery(project) {
+  const gallerySection = document.getElementById("project-gallery");
+  const galleryGrid = document.getElementById("project-gallery-grid");
+  if (!gallerySection || !galleryGrid) return;
+
+  const items = Array.isArray(project.gallery) ? project.gallery : [];
+  if (!items.length) {
+    gallerySection.style.display = "none";
+    galleryGrid.innerHTML = "";
+    return;
+  }
+
+  galleryLightboxItems = items;
+  gallerySection.style.display = "block";
+
+  galleryGrid.innerHTML = items
+    .map((item, idx) => {
+      const src = encodeURI(resolvePath(item.src));
+      const title = escapeGalleryHtml(item.title || "");
+      const caption = escapeGalleryHtml(item.caption || item.title || "");
+      const alt = escapeGalleryHtml(item.alt || item.title || project.title);
+      const mobileClass = item.mobile ? " project-gallery__item--mobile" : "";
+
+      return `
+        <button type="button" class="project-gallery__item${mobileClass}" data-gallery-index="${idx}" aria-label="${caption}">
+          <div class="project-gallery__thumb">
+            <picture>
+              <source srcset="${src}" type="image/webp" />
+              <img src="${src}" alt="${alt}" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+          ${title ? `<span class="project-gallery__caption">${title}</span>` : ""}
+        </button>`;
+    })
+    .join("");
+
+  galleryGrid.querySelectorAll("[data-gallery-index]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const idx = parseInt(btn.getAttribute("data-gallery-index"), 10) || 0;
+      openGalleryLightbox(idx);
+    });
+  });
+}
+
+function ensureGalleryLightbox() {
+  let modal = document.getElementById("project-lightbox");
+  if (modal) return modal;
+
+  modal = document.createElement("div");
+  modal.id = "project-lightbox";
+  modal.className = "project-lightbox";
+  modal.setAttribute("role", "dialog");
+  modal.setAttribute("aria-modal", "true");
+  modal.setAttribute("aria-hidden", "true");
+  modal.innerHTML = `
+    <div class="project-lightbox__backdrop" data-lightbox-close></div>
+    <div class="project-lightbox__dialog">
+      <button type="button" class="project-lightbox__close" data-lightbox-close aria-label="Close preview">&times;</button>
+      <button type="button" class="project-lightbox__nav project-lightbox__nav--prev" data-lightbox-prev aria-label="Previous image">&#8249;</button>
+      <figure class="project-lightbox__figure">
+        <img id="project-lightbox-img" src="" alt="" />
+        <figcaption id="project-lightbox-caption" class="project-lightbox__caption"></figcaption>
+      </figure>
+      <button type="button" class="project-lightbox__nav project-lightbox__nav--next" data-lightbox-next aria-label="Next image">&#8250;</button>
+    </div>`;
+  document.body.appendChild(modal);
+
+  modal.querySelectorAll("[data-lightbox-close]").forEach((el) => {
+    el.addEventListener("click", closeGalleryLightbox);
+  });
+  modal.querySelector("[data-lightbox-prev]").addEventListener("click", () => stepGalleryLightbox(-1));
+  modal.querySelector("[data-lightbox-next]").addEventListener("click", () => stepGalleryLightbox(1));
+
+  document.addEventListener("keydown", (e) => {
+    if (!modal.classList.contains("is-open")) return;
+    if (e.key === "Escape") closeGalleryLightbox();
+    if (e.key === "ArrowLeft") stepGalleryLightbox(-1);
+    if (e.key === "ArrowRight") stepGalleryLightbox(1);
+  });
+
+  return modal;
+}
+
+function openGalleryLightbox(index) {
+  if (!galleryLightboxItems.length) return;
+  galleryLightboxIndex = ((index % galleryLightboxItems.length) + galleryLightboxItems.length) % galleryLightboxItems.length;
+  const modal = ensureGalleryLightbox();
+  updateGalleryLightboxView(modal);
+  modal.classList.add("is-open");
+  modal.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+}
+
+function closeGalleryLightbox() {
+  const modal = document.getElementById("project-lightbox");
+  if (!modal) return;
+  modal.classList.remove("is-open");
+  modal.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+}
+
+function stepGalleryLightbox(delta) {
+  if (!galleryLightboxItems.length) return;
+  galleryLightboxIndex = (galleryLightboxIndex + delta + galleryLightboxItems.length) % galleryLightboxItems.length;
+  const modal = document.getElementById("project-lightbox");
+  if (modal) updateGalleryLightboxView(modal);
+}
+
+function updateGalleryLightboxView(modal) {
+  const item = galleryLightboxItems[galleryLightboxIndex];
+  if (!item) return;
+  const img = modal.querySelector("#project-lightbox-img");
+  const cap = modal.querySelector("#project-lightbox-caption");
+  if (img) {
+    img.src = encodeURI(resolvePath(item.src));
+    img.alt = item.alt || item.title || "";
+  }
+  if (cap) {
+    const counter = `${galleryLightboxIndex + 1} / ${galleryLightboxItems.length}`;
+    cap.textContent = item.caption ? `${item.caption} (${counter})` : counter;
+  }
+}
+
+function escapeGalleryHtml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#039;");
 }
 
 /* ── Related Projects ── */

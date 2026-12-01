@@ -7,6 +7,153 @@
 
 const PROJECTS = [
   {
+    id: "capaventure-tunisie",
+    title: "CapAventure Tunisie",
+    subtitle: "Outdoor Equipment & Expedition Pack Rental Platform",
+    eyebrow: "Vue 3 E-Commerce SPA · 2026",
+    category: "web",
+    featured: true,
+    tags: ["Vue 3", "Vue Router", "Vite", "CSS3", "LocalStorage"],
+    thumbnail: "assets/screenshots/CapAventure-Tunisie.webp",
+    hero: "assets/screenshots/CapAventure-Tunisie.webp",
+    image: "assets/screenshots/CapAventure-Tunisie.webp",
+    imageAlt: "CapAventure Tunisie outdoor equipment and expedition pack rental platform interface",
+    background: "#10241b",
+    foreground: "#f7f5ef",
+    description:
+      "A front-end single-page web application for renting outdoor gear and expedition packs across Tunisia (mountain, sea, and Sahara), built with Vue 3 (Options API), Vue Router, and Vite.",
+    problem:
+      "Outdoor enthusiasts in Tunisia often struggle to browse curated expedition packs, check live equipment stock, and calculate transparent multi-day rental quotes with deposits and club discounts in one place.",
+    solution:
+      "A responsive dual-mode SPA pairing a tailored desktop storefront with a mobile app-like interface, combining multi-criteria catalog filtering, pack variant selection, live stock tracking, dynamic TND quote calculation, printable booking receipts, and localStorage persistence.",
+    highlights: [
+      "Adaptive desktop & mobile-first interface with quick search, activity tiles, favorites, and floating mobile navigation dock",
+      "Expedition packs catalog (Mountain, Sea, Desert) with keyword search, category & max daily rate filters, promo filter, and multi-criteria sorting",
+      "Interactive pack detail view with variant color/thumbnail selector, mandatory size selection, member vs. standard deposit calculation, and tabbed specs",
+      "Individual gear catalog featuring live stock badges (In Stock, Low Stock, Temporarily Out of Stock) and quantity controls",
+      "Dynamic cart & itemized quote builder in Tunisian Dinars (TND) calculating rental duration, member discount (-10% + waived deposit), damage insurance (+15%), and 19% VAT",
+      "Verified customer reviews dashboard with star distribution bars, rating filters, interactive review submission, and print-ready reservation receipts",
+    ],
+    gallery: [
+      {
+        src: "assets/screenshots/CapAventure-Tunisie.webp",
+        title: "Desktop Home",
+        caption: "Desktop Home — Hero banner, trust pillars & popular packs",
+        alt: "CapAventure Tunisie desktop homepage showing hero banner and value propositions",
+      },
+      {
+        src: "assets/screenshots/CapAventure-Packs.webp",
+        title: "Packs Catalog",
+        caption: "Adventure Packs — Search, category chips, price cap & promo filter",
+        alt: "CapAventure Tunisie packs catalog with filtering and sorting controls",
+      },
+      {
+        src: "assets/screenshots/CapAventure-Pack-Detail.webp",
+        title: "Pack Detail",
+        caption: "Pack Detail — Variant swatches, mandatory size & deposit breakdown",
+        alt: "CapAventure Tunisie pack detail page with variant selector and tabs",
+      },
+      {
+        src: "assets/screenshots/CapAventure-Equipment.webp",
+        title: "Equipment Catalog",
+        caption: "Equipment Inventory — Live stock badges & inline quantity controls",
+        alt: "CapAventure Tunisie equipment catalog with live stock indicators",
+      },
+      {
+        src: "assets/screenshots/CapAventure-Cart.webp",
+        title: "Cart & Quote",
+        caption: "Cart & Detailed Quote — Date duration, club -10% & 19% VAT summary",
+        alt: "CapAventure Tunisie shopping cart and itemized TND quote builder",
+      },
+      {
+        src: "assets/screenshots/CapAventure-Reviews.webp",
+        title: "Customer Reviews",
+        caption: "Customer Reviews — Star breakdown, rating filters & review form",
+        alt: "CapAventure Tunisie customer reviews page with rating distribution",
+      },
+      {
+        src: "assets/screenshots/CapAventure-Mobile.webp",
+        title: "Mobile Home",
+        caption: "Mobile Experience — App-style home, activity icons & bottom dock",
+        alt: "CapAventure Tunisie mobile home interface with bottom navigation dock",
+        mobile: true,
+      },
+    ],
+    liveUrl: "https://mohamedaminebenmasseoud.github.io/capaventure-tunisie/#/",
+    repoUrl: "https://github.com/MohamedAmineBenMasseoud/capaventure-tunisie",
+    date: "2026-12",
+    accent: "#10241b",
+    avatar: "CA",
+    statCategory: "Vue 3 SPA",
+    miniDesc: "Vue 3 outdoor rental platform with packs, live gear stock & TND quote builder.",
+    cardTag: "Vue 3 · Router · Vite",
+    fr: {
+      subtitle: "Plateforme de Location de Matériel & Packs d'Expédition",
+      eyebrow: "SPA E-Commerce Vue 3 · 2026",
+      description:
+        "Une application web front-end monopage de location de matériel de plein air et de packs d'expédition en Tunisie (montagne, mer et Sahara), développée avec Vue 3 (Options API), Vue Router et Vite.",
+      problem:
+        "Les passionnés de plein air en Tunisie manquent souvent d'une plateforme unifiée pour explorer des packs d'expédition adaptés, vérifier la disponibilité du matériel en direct et estimer leurs devis multi-jours avec caution et réduction club.",
+      solution:
+        "Une SPA responsive combinant une vitrine desktop soignée et une expérience mobile façon application, intégrant filtrage multicritères, sélection de variantes, suivi des stocks en direct, devis dynamique en dinars tunisiens (DT), reçu imprimable et persistance localStorage.",
+      highlights: [
+        "Accueil adaptatif desktop & mobile avec recherche rapide, tuiles d'activités, favoris locaux et barre de navigation flottante",
+        "Catalogue de packs d'aventure (Montagne, Mer, Désert) filtrable par mot-clé, catégorie, tarif max/jour, promotions et tri multicritères",
+        "Fiche pack détaillée avec sélection de variante (miniatures & pastilles couleur), taille obligatoire, calcul de caution membre/standard et onglets",
+        "Catalogue d'équipement individuel avec indicateurs de stock en direct (En stock, Stock faible, Rupture temporaire) et ajustement des quantités",
+        "Panier & devis détaillé en DT calculant la durée selon les dates, la réduction carte membre (-10 % + caution offerte), l'assurance casse (+15 %) et la TVA (19 %)",
+        "Espace avis clients avec moyenne globale, répartition par étoiles, filtrage par note, formulaire d'ajout et reçu de réservation imprimable",
+      ],
+      gallery: [
+        {
+          src: "assets/screenshots/CapAventure-Tunisie.webp",
+          title: "Accueil Desktop",
+          caption: "Accueil Desktop — Bannière hero, piliers de confiance & packs populaires",
+          alt: "Page d'accueil desktop CapAventure Tunisie",
+        },
+        {
+          src: "assets/screenshots/CapAventure-Packs.webp",
+          title: "Catalogue Packs",
+          caption: "Packs d'aventure — Recherche, catégories, plafond tarifaire & promos",
+          alt: "Catalogue des packs CapAventure Tunisie avec filtres et tri",
+        },
+        {
+          src: "assets/screenshots/CapAventure-Pack-Detail.webp",
+          title: "Détail d'un Pack",
+          caption: "Détail Pack — Pastilles variantes, taille obligatoire & caution membre",
+          alt: "Page détail d'un pack CapAventure Tunisie",
+        },
+        {
+          src: "assets/screenshots/CapAventure-Equipment.webp",
+          title: "Catalogue Matériel",
+          caption: "Catalogue Matériel — Suivi de stock en direct & sélecteurs de quantité",
+          alt: "Catalogue d'équipement CapAventure Tunisie avec statuts de stock",
+        },
+        {
+          src: "assets/screenshots/CapAventure-Cart.webp",
+          title: "Panier & Devis",
+          caption: "Panier & Devis — Durée par dates, remise club -10 % & TVA 19 %",
+          alt: "Panier et devis détaillé en dinars tunisiens CapAventure Tunisie",
+        },
+        {
+          src: "assets/screenshots/CapAventure-Reviews.webp",
+          title: "Avis Clients",
+          caption: "Avis Clients — Répartition par étoiles, filtres & formulaire d'avis",
+          alt: "Page des avis clients CapAventure Tunisie",
+        },
+        {
+          src: "assets/screenshots/CapAventure-Mobile.webp",
+          title: "Accueil Mobile",
+          caption: "Vue Mobile — Interface façon app, icônes d'activités & dock flottant",
+          alt: "Interface mobile CapAventure Tunisie avec barre de navigation flottante",
+          mobile: true,
+        },
+      ],
+      miniDesc: "Plateforme Vue 3 de location outdoor avec packs, stock en direct & devis DT.",
+      statCategory: "SPA Vue 3",
+    },
+  },
+  {
     id: "stageconnect",
     title: "StageConnect ISET",
     subtitle: "Internship Management Platform Prototype",

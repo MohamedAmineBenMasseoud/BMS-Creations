@@ -136,6 +136,8 @@ const I18N = {
       cameraNoticeTitle: "Camera Permission & Privacy Notice",
       cameraNoticeText: "A camera permission is requested in your browser for real-time local hand tracking. No video stream, photos, or biometric data are ever recorded or transmitted outside your device.",
       demoTitle: "Project Demo",
+      galleryTitle: "Interface Gallery",
+      gallerySubtitle: "Click any screen to inspect the full desktop and mobile views.",
     },
     about: {
       label: "About Mohamed Amine",
@@ -377,6 +379,8 @@ const I18N = {
       cameraNoticeTitle: "Autorisation Caméra & Confidentialité",
       cameraNoticeText: "Une autorisation caméra est requise pour le suivi gestuel local en temps réel. Aucun flux vidéo, photo ou donnée biométrique n'est jamais enregistré ni transmis.",
       demoTitle: "Démo du Projet",
+      galleryTitle: "Galerie d'Interfaces",
+      gallerySubtitle: "Cliquez sur une capture pour inspecter les vues desktop et mobile en plein écran.",
     },
     about: {
       label: "À Propos de Mohamed Amine",

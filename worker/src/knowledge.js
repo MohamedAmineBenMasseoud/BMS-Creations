@@ -45,7 +45,15 @@ export const SOURCE_OF_TRUTH = `
   * Current involvement: Enactus ISET Bizerte, contributing to the development and organizational structure of the student club.
 
 4. PROJECTS (VERIFIED DETAILS & CV):
-1. StageConnect ISET (Internship Management Platform Prototype · 2026):
+1. CapAventure Tunisie (Outdoor Equipment & Expedition Pack Rental Platform · 2026):
+   - Description: A front-end single-page web application for renting outdoor gear and expedition packs across Tunisia (mountain, sea, and Sahara), built with Vue 3 (Options API), Vue Router, and Vite.
+   - Features: Adaptive desktop and mobile app-style home interface; 6 expedition packs catalog (Mountain, Sea, Desert) with multi-criteria filtering and sorting; pack detail view with variant swatches, mandatory size, and member/standard deposit calculation; 8-item gear catalog with live stock indicators and quantity controls; cart and itemized TND quote builder with duration calculation, -10% member discount, +15% damage insurance, and 19% VAT; customer reviews with star distribution, rating filters, printable booking receipts, and localStorage persistence.
+   - Technologies: Vue 3, Vue Router, Vite, CSS3, LocalStorage.
+   - Live URL: https://mohamedaminebenmasseoud.github.io/capaventure-tunisie/#/
+   - Repo URL: https://github.com/MohamedAmineBenMasseoud/capaventure-tunisie
+   - Case Study: projects/capaventure-tunisie/index.html
+
+2. StageConnect ISET (Internship Management Platform Prototype · 2026):
    - Description: A static internship management platform prototype for ISET Djerba students and partner companies, featuring internship search, simulated dashboards, and Google Sheets integration.
    - Features: Internship search with live multi-criteria filtering by department, level, duration, and keyword; interactive student and company dashboard simulations with application tracking; public student review system connected to Google Sheets via Google Apps Script Web App; analytics dashboards with interactive statistical charts powered by Chart.js; simulated messaging interface and print-ready PDF internship report templates.
    - Technologies: HTML5, CSS3, JavaScript, LocalStorage, Chart.js, Google Apps Script (Google Sheets API).
@@ -53,7 +61,7 @@ export const SOURCE_OF_TRUTH = `
    - Repo URL: https://github.com/mohamedaminebenmasseoud/StageConnect-ISET
    - Case Study: projects/stageconnect/index.html
 
-2. Enactus ISET Djerba (Showcase Platform · 2026):
+3. Enactus ISET Djerba (Showcase Platform · 2026):
    - Description: The official one-page showcase website for the Enactus ISET Djerba chapter, highlighting student-led social entrepreneurship projects, team members, and community initiatives.
    - Features: Hero section with background video integration and responsive call-to-actions; interactive before-and-after comparison sliders showcasing sustainable community projects; custom two-face team member cards with animated CSS clip-path reveal effects; accessible zero-dependency single-page architecture built with vanilla web technologies.
    - Technologies: HTML5, CSS3, JavaScript, UI/UX, Social Impact.
@@ -61,7 +69,7 @@ export const SOURCE_OF_TRUTH = `
    - Repo URL: https://github.com/enactus-alt/Enactus-ISET-JB-
    - Case Study: projects/enactus-iset/index.html
 
-3. Hand Tracking + 3D Particle System (Pro · 2026):
+4. Hand Tracking + 3D Particle System (Pro · 2026):
    - Description: A single-file browser experience that uses MediaPipe Hands for real-time webcam hand tracking and Three.js for an interactive 3D particle simulation.
    - Features: Real-time 21-point hand tracking with MediaPipe Hands via webcam; 3D particle system of ~18,000 points rendered with Three.js and additive blending; finger gesture recognition driving shape morphing between heart, 3D star, and smooth sphere; touchless swirl, rotation, and particle scaling influenced by fingertip position and depth.
    - Technologies: Three.js, MediaPipe Hands, WebGL, JavaScript.
@@ -69,7 +77,7 @@ export const SOURCE_OF_TRUTH = `
    - Repo URL: https://github.com/mohamedaminebenmasseoud/Particle-Heart
    - Case Study: projects/particle-heart/index.html
 
-4. Gesture Puzzle: Studio Edition Premium (Vision Motion Game · 2026):
+5. Gesture Puzzle: Studio Edition Premium (Vision Motion Game · 2026):
    - Description: A browser-based motion game that captures a photo from your webcam using a dual-hand frame, slices it into a 3x3 jigsaw puzzle, and lets you solve it via pinch-and-drag gestures.
    - Features: Two-handed frame detection mode to capture and slice live webcam photos into 3x3 puzzles; custom bezier-curve jigsaw piece generation rendered directly onto HTML5 Canvas; real-time pinch-and-drag gesture detection calculated from thumb-to-index distance; integrated sound effects using Web Audio API and client-side win detection.
    - Technologies: JavaScript, HTML5 Canvas, MediaPipe Hands, Web Audio API.
@@ -77,7 +85,7 @@ export const SOURCE_OF_TRUTH = `
    - Repo URL: https://github.com/mohamedaminebenmasseoud/Gesture-Puzzle
    - Case Study: projects/gesture-puzzle/index.html
 
-5. SYZ — My Plot Twist (Interactive Storytelling · 2026):
+6. SYZ — My Plot Twist (Interactive Storytelling · 2026):
    - Description: An interactive choose-your-own-adventure storytelling experience with dynamic branching narrative trees and browser state saving.
    - Features: Branching decision tree engine with multiple narrative arcs and endings; local storage state preservation for seamless reading resumption; ambient background audio and tactile typographic feedback; responsive layout optimized for desktop and mobile reading.
    - Technologies: JavaScript, HTML5, CSS3, Web Audio API, UI/UX, LocalStorage.
@@ -85,12 +93,12 @@ export const SOURCE_OF_TRUTH = `
    - Repo URL: https://github.com/mohamedaminebenmasseoud/My-Plot-Twist-by-SYZ
    - Case Study: projects/my-plot-twist/index.html
 
-6. Djerba Budget (Personal Web Application · CV):
+7. Djerba Budget (Personal Web Application · CV):
    - Description: Conception d'une application web de gestion budgétaire personnelle : dépenses, historique et objectifs d'épargne. Développement d'une interface responsive avec sauvegarde locale des données.
    - Technologies: HTML, CSS, JavaScript, LocalStorage.
    - Note: Application personnelle mentionnée dans le CV ; aucun lien public.
 
-7. EcoCampus – FolkValley (Academic Project · CV):
+8. EcoCampus – FolkValley (Academic Project · CV):
    - Description: Développement d'un programme en C pour traiter et analyser des données de consommation. Création d'un tableau de bord web interactif avec filtres et visualisations statistiques.
    - Technologies: C, HTML, CSS, JavaScript, JSON, Chart.js.
    - Note: Projet académique mentionné dans le CV ; aucun lien public.
