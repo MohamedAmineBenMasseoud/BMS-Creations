@@ -855,6 +855,27 @@ const PROJECTS = [
       "Finger gesture recognition driving shape morphing between heart, 3D star, and smooth sphere",
       "Touchless swirl, rotation, and particle scaling influenced by fingertip position and depth",
     ],
+    gallery: [
+      {
+        src: "assets/screenshots/Particle-Heart.webp",
+        title: "3D Particle Heart (Desktop)",
+        caption: "Desktop WebGL Scene — ~18,000 additive particles at 60 FPS with gesture legend",
+        alt: "Three.js 3D particle heart rendered at 60 FPS on desktop",
+      },
+      {
+        src: "assets/screenshots/Particle-Heart-Camera-Prompt.webp",
+        title: "Camera Permission HUD",
+        caption: "Webcam Status HUD — Real-time camera access prompt & localized gesture controls",
+        alt: "Particle Heart desktop view showing camera permission prompt and gesture guide",
+      },
+      {
+        src: "assets/screenshots/Particle-Heart-Mobile.webp",
+        title: "Mobile WebGL View (390×844)",
+        caption: "Mobile Experience — Responsive Three.js canvas resize & gesture legend at 390×844",
+        alt: "Particle Heart mobile viewport at 390x844",
+        mobile: true,
+      },
+    ],
     cameraNotice:
       "A camera permission is requested in your browser for real-time local hand tracking. No video stream, photos, or biometric data are ever recorded or transmitted outside your device.",
     liveUrl: "https://mohamedaminebenmasseoud.github.io/Particle-Heart/",
@@ -879,6 +900,27 @@ const PROJECTS = [
         "Système de ~18 000 particules 3D rendu avec Three.js et mélange additif de couleurs",
         "Reconnaissance gestuelle des doigts déclenchant la métamorphose en cœur, étoile 3D et sphère",
         "Tourbillon, rotation et mise à l'échelle des particules sans contact selon la position et la profondeur de l'index",
+      ],
+      gallery: [
+        {
+          src: "assets/screenshots/Particle-Heart.webp",
+          title: "Cœur de Particules 3D (Desktop)",
+          caption: "Scène WebGL Desktop — ~18 000 particules additives à 60 FPS et légende gestuelle",
+          alt: "Cœur de particules 3D Three.js à 60 FPS sur desktop",
+        },
+        {
+          src: "assets/screenshots/Particle-Heart-Camera-Prompt.webp",
+          title: "Bandeau d'Autorisation Caméra",
+          caption: "Statut Webcam — Demande d'accès caméra en temps réel & guide des gestes",
+          alt: "Vue desktop avec bandeau d'accès caméra et légende des gestes",
+        },
+        {
+          src: "assets/screenshots/Particle-Heart-Mobile.webp",
+          title: "Vue Mobile WebGL (390×844)",
+          caption: "Expérience Mobile — Canvas Three.js adaptatif & légende gestuelle en 390×844",
+          alt: "Vue mobile du système de particules 3D en 390x844",
+          mobile: true,
+        },
       ],
       miniDesc: "18 000 particules WebGL métamorphosées par suivi gestuel MediaPipe.",
       statCategory: "Vision · 3D",
