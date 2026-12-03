@@ -7,6 +7,113 @@
 
 const PROJECTS = [
   {
+    id: "lily-point-lines",
+    title: "Lily Point-Lines",
+    subtitle: "Procedural 3D WebGL Botanical Artwork",
+    eyebrow: "Creative Coding & WebGL · 2026",
+    category: "interactive",
+    featured: true,
+    tags: ["WebGL", "GLSL", "JavaScript", "HTML5", "Procedural 3D"],
+    thumbnail: "assets/screenshots/Lily-Point-Lines.webp",
+    hero: "assets/screenshots/Lily-Point-Lines.webp",
+    image: "assets/screenshots/Lily-Point-Lines.webp",
+    imageAlt: "Lily Point-Lines procedural 3D WebGL bouquet of lilies rendered with point clouds and lines",
+    background: "#12080d",
+    foreground: "#fff5f8",
+    description:
+      "A self-contained WebGL procedural 3D artwork rendering an animated bouquet of lilies using deterministic point clouds and line primitives, with zero external libraries or build tools.",
+    problem:
+      "Generating organic botanical forms—ruffled petals, stamens, stems, and fine edge hairs—entirely in code without 3D model assets or external engines requires parametric surface math and custom GLSL shading.",
+    solution:
+      "A single-file HTML5/WebGL experience combining a deterministic PRNG geometry generator with a three-pass GLSL render pipeline (opaque point cloud, semi-transparent connection lines, and depth-biased edge hairs) animated by multi-layered trigonometric flow fields.",
+    highlights: [
+      "Three blooming 6-petal lilies (inner & outer whorls) with ruffled parametric surfaces, nectar gradients, spots, sparkle grains, 6 stamens, and central pistil",
+      "One drooping wilted lily, one ribbed flower bud, five leaves, and five quadratic Bézier stems converging at a shared root",
+      "Multi-layered GLSL vertex animation driving breathing wobble, fine surface ripples, grain shimmer, and delicate edge-hair sway",
+      "Three-pass WebGL draw pipeline: opaque point cloud (gl.POINTS), background connection lines (gl.LINES), and depth-biased edge hairs",
+      "Interactive pointer-controlled camera tilt/rotation, Spacebar pause/resume, and PNG export",
+    ],
+    challenges: [
+      "Balancing depth testing and alpha blending across three distinct WebGL draw passes so background connection lines and edge hairs never occlude or z-fight with the opaque point cloud",
+      "Crafting parametric petal, stamen, and quadratic Bézier stem equations that feel organic while remaining 100% deterministic via seeded PRNG",
+    ],
+    result:
+      "Delivered as a zero-dependency single-file WebGL artwork (`lily.html`) running smoothly in any modern browser and published live on GitHub Pages.",
+    gallery: [
+      {
+        src: "assets/screenshots/Lily-Point-Lines.webp",
+        title: "Bouquet Hero View",
+        caption: "Front View — Three blooming lilies, wilted lily, bud, connection lines & Pause/PNG controls",
+        alt: "Lily Point-Lines front hero view",
+      },
+      {
+        src: "assets/screenshots/Lily-Point-Lines-Angled.webp",
+        title: "Angled Camera Perspective",
+        caption: "Pointer-Tilted View — 3D depth of parametric petals, stamens, and quadratic Bézier stems",
+        alt: "Lily Point-Lines angled 3D perspective",
+      },
+      {
+        src: "assets/screenshots/Lily-Point-Lines-Seed777.webp",
+        title: "Deterministic Seed #777",
+        caption: "Seeded Variation — Alternate PRNG arrangement showcasing deterministic procedural generation",
+        alt: "Lily Point-Lines seeded procedural variation 777",
+      },
+    ],
+    liveUrl: "https://mohamedaminebenmasseoud.github.io/The-Wiggly-Bouquet/",
+    repoUrl: "https://github.com/MohamedAmineBenMasseoud/The-Wiggly-Bouquet",
+    date: "2026-12",
+    accent: "#12080d",
+    avatar: "LP",
+    statCategory: "WebGL · 3D",
+    miniDesc: "Zero-dependency procedural 3D WebGL lily bouquet using point clouds & GLSL flow fields.",
+    cardTag: "WebGL · GLSL · Procedural",
+    fr: {
+      subtitle: "Œuvre 3D Procédurale WebGL par Nuages de Points & Lignes",
+      eyebrow: "Creative Coding & WebGL · 2026",
+      description:
+        "Une œuvre 3D générative autonome en WebGL affichant un bouquet animé de lys à l'aide de nuages de points déterministes et de primitives linéaires, sans aucune bibliothèque externe ni outil de build.",
+      problem:
+        "Générer des formes botaniques organiques — pétales ondulés, étamines, tiges et cils délicats — entièrement par le code sans modèles 3D ni moteur externe exige des surfaces paramétriques et des shaders GLSL sur mesure.",
+      solution:
+        "Une expérience HTML5/WebGL monofichier combinant un générateur géométrique déterministe (PRNG) et un pipeline de rendu GLSL en trois passes (nuage de points opaque, lignes de connexion semi-transparentes et poils de bordure) animé par des champs de flux trigonométriques.",
+      highlights: [
+        "Trois lys épanouis à 6 pétales (verticilles interne et externe) avec surfaces paramétriques ondulées, dégradés de nectar, taches, grains scintillants, 6 étamines et pistil central",
+        "Un lys fané retombant, un bouton floral côtelé, cinq feuilles et cinq tiges en courbes de Bézier quadratiques convergeant vers une racine commune",
+        "Animation de sommets GLSL multicouche produisant une respiration lente, des ondulations de surface, un scintillement et le balancement des cils",
+        "Pipeline WebGL en 3 passes : nuage de points opaque (gl.POINTS), lignes de connexion en arrière-plan (gl.LINES) et cils de bordure avec biais de profondeur",
+        "Inclinaison et rotation de la caméra au pointeur, pause/reprise via Espace et export PNG intégré",
+      ],
+      challenges: [
+        "Équilibrer le test de profondeur et le mélange alpha sur trois passes WebGL distinctes pour éviter tout artefact d'occlusion ou de z-fighting",
+        "Formuler des équations paramétriques de pétales, d'étamines et de tiges de Bézier quadratiques à la fois organiques et 100 % déterministes par graine PRNG",
+      ],
+      result:
+        "Réalisé sous forme d'œuvre WebGL autonome monofichier (`lily.html`) fluide dans tout navigateur moderne et déployé sur GitHub Pages.",
+      gallery: [
+        {
+          src: "assets/screenshots/Lily-Point-Lines.webp",
+          title: "Vue Principale du Bouquet",
+          caption: "Vue de Face — Trois lys épanouis, lys fané, bouton, lignes de connexion & contrôles Pause/PNG",
+          alt: "Vue principale de Lily Point-Lines",
+        },
+        {
+          src: "assets/screenshots/Lily-Point-Lines-Angled.webp",
+          title: "Perspective Inclinée 3D",
+          caption: "Rotation au Pointeur — Profondeur 3D des pétales paramétriques, étamines et tiges de Bézier",
+          alt: "Perspective 3D inclinée de Lily Point-Lines",
+        },
+        {
+          src: "assets/screenshots/Lily-Point-Lines-Seed777.webp",
+          title: "Graine Déterministe #777",
+          caption: "Variation par Graine — Agencement alternatif illustrant la génération procédurale déterministe",
+          alt: "Variation procédurale graine 777 de Lily Point-Lines",
+        },
+      ],
+      miniDesc: "Bouquet de lys 3D procédural en WebGL pur par nuages de points & shaders GLSL.",
+      statCategory: "WebGL · 3D",
+    },
+  },
+  {
     id: "ecocampus",
     title: "EcoCampus – FolkValley",
     subtitle: "Campus Resource Monitoring — C99 Engine & 7-Page Web Dashboard",
@@ -855,27 +962,6 @@ const PROJECTS = [
       "Finger gesture recognition driving shape morphing between heart, 3D star, and smooth sphere",
       "Touchless swirl, rotation, and particle scaling influenced by fingertip position and depth",
     ],
-    gallery: [
-      {
-        src: "assets/screenshots/Particle-Heart.webp",
-        title: "3D Particle Heart (Desktop)",
-        caption: "Desktop WebGL Scene — ~18,000 additive particles at 60 FPS with gesture legend",
-        alt: "Three.js 3D particle heart rendered at 60 FPS on desktop",
-      },
-      {
-        src: "assets/screenshots/Particle-Heart-Camera-Prompt.webp",
-        title: "Camera Permission HUD",
-        caption: "Webcam Status HUD — Real-time camera access prompt & localized gesture controls",
-        alt: "Particle Heart desktop view showing camera permission prompt and gesture guide",
-      },
-      {
-        src: "assets/screenshots/Particle-Heart-Mobile.webp",
-        title: "Mobile WebGL View (390×844)",
-        caption: "Mobile Experience — Responsive Three.js canvas resize & gesture legend at 390×844",
-        alt: "Particle Heart mobile viewport at 390x844",
-        mobile: true,
-      },
-    ],
     cameraNotice:
       "A camera permission is requested in your browser for real-time local hand tracking. No video stream, photos, or biometric data are ever recorded or transmitted outside your device.",
     liveUrl: "https://mohamedaminebenmasseoud.github.io/Particle-Heart/",
@@ -900,27 +986,6 @@ const PROJECTS = [
         "Système de ~18 000 particules 3D rendu avec Three.js et mélange additif de couleurs",
         "Reconnaissance gestuelle des doigts déclenchant la métamorphose en cœur, étoile 3D et sphère",
         "Tourbillon, rotation et mise à l'échelle des particules sans contact selon la position et la profondeur de l'index",
-      ],
-      gallery: [
-        {
-          src: "assets/screenshots/Particle-Heart.webp",
-          title: "Cœur de Particules 3D (Desktop)",
-          caption: "Scène WebGL Desktop — ~18 000 particules additives à 60 FPS et légende gestuelle",
-          alt: "Cœur de particules 3D Three.js à 60 FPS sur desktop",
-        },
-        {
-          src: "assets/screenshots/Particle-Heart-Camera-Prompt.webp",
-          title: "Bandeau d'Autorisation Caméra",
-          caption: "Statut Webcam — Demande d'accès caméra en temps réel & guide des gestes",
-          alt: "Vue desktop avec bandeau d'accès caméra et légende des gestes",
-        },
-        {
-          src: "assets/screenshots/Particle-Heart-Mobile.webp",
-          title: "Vue Mobile WebGL (390×844)",
-          caption: "Expérience Mobile — Canvas Three.js adaptatif & légende gestuelle en 390×844",
-          alt: "Vue mobile du système de particules 3D en 390x844",
-          mobile: true,
-        },
       ],
       miniDesc: "18 000 particules WebGL métamorphosées par suivi gestuel MediaPipe.",
       statCategory: "Vision · 3D",
